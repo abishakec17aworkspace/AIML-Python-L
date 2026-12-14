@@ -1,0 +1,14 @@
+Machine Learning is a branch of Artificial Intelligence.
+
+Machine Learning allows computers to learn patterns
+from data without explicitly programming every rule.
+
+There are three major types of machine learning:
+
+1. Supervised Learning
+2. Unsupervised Learning
+3. Reinforcement Learning
+
+Supervised learning uses labeled data.
+Unsupervised learning finds patterns in unlabeled data.
+Reinforcement learning learns through rewards and penalties.

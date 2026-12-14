@@ -1,0 +1,19 @@
+RAG stands for Retrieval-Augmented Generation.
+
+RAG combines information retrieval with
+Large Language Model generation.
+
+The RAG system retrieves relevant information
+from external documents before generating an answer.
+
+The main components of RAG include:
+
+1. Document Loading
+2. Text Chunking
+3. Embedding Generation
+4. Vector Storage
+5. Retrieval
+6. LLM Generation
+
+RAG helps language models answer questions
+using external knowledge.
