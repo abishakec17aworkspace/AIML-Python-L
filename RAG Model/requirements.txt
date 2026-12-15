@@ -1,0 +1,13 @@
+# Embeddings
+sentence-transformers
+
+# Numerical operations
+numpy
+
+# Environment variables
+python-dotenv
+
+# LLM integration
+openai
+
+sentence-transformers
