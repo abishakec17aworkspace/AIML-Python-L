@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="brand">
+                <div class="brand-icon">✦</div>
+                <h2>RAG Chat</h2>
+            </div>
+
+            <button class="new-chat">+ New Chat</button>
+        </header>
+
+        <!-- Chat Area -->
+        <main class="chat-area">
+
+            <div class="welcome">
+                <div class="welcome-icon">✦</div>
+                <h1>How can I help you?</h1>
+                <p>Ask anything about your documents.</p>
+            </div>
+
+            <!-- User Message -->
+            <div class="message user-message">
+                <div class="message-content">
+                    Why do we use RAG?
+                </div>
+            </div>
+
+            <!-- AI Message -->
+            <div class="message assistant-message">
+
+                <div class="assistant-avatar">✦</div>
+
+                <div class="message-content">
+
+                    <h3>Why do we use RAG?</h3>
+
+                    <p>
+                        RAG (Retrieval-Augmented Generation) combines
+                        information retrieval with Large Language Models
+                        to generate answers using external knowledge.
+                    </p>
+
+                    <h4>Main benefits</h4>
+
+                    <ul>
+                        <li>Provides access to external knowledge.</li>
+                        <li>Uses updated information from documents.</li>
+                        <li>Supports domain-specific answers.</li>
+                        <li>Helps reduce hallucinations.</li>
+                        <li>Provides context-based responses.</li>
+                    </ul>
+
+                    <h4>How RAG works</h4>
+
+                    <ol>
+                        <li>Document Loading</li>
+                        <li>Text Chunking</li>
+                        <li>Embedding Generation</li>
+                        <li>Vector Storage</li>
+                        <li>Retrieval</li>
+                        <li>LLM Generation</li>
+                    </ol>
+
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Input Area -->
+        <footer class="chat-footer">
+            <form class="chat-input-container">
+
+                <input
+                    type="text"
+                    placeholder="Message RAG Chat..."
+                    aria-label="Your message"
+                >
+
+                <button type="submit" aria-label="Send message">
+                    ↑
+                </button>
+
+            </form>
+
+            <p class="footer-note">
+                RAG Chat can make mistakes. Verify important information.
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

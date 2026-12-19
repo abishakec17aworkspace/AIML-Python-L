@@ -13,3 +13,5 @@ openai
 sentence-transformers
 
 requests
+
+streamlit
