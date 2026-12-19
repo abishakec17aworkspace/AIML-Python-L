@@ -11,3 +11,5 @@ python-dotenv
 openai
 
 sentence-transformers
+
+requests
